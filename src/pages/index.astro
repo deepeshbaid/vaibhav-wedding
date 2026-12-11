@@ -12,6 +12,7 @@ import '../styles/buttons.css';
 import '../styles/scroll-layer.css';
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
+import { inject } from '@vercel/analytics';
 // The loading screen's two fonts, preloaded so its text doesn't re-wrap (and shift the stage)
 // when they arrive late on a slow connection. Same files the @font-face rules use.
 import fontSplashText from '@fontsource/cormorant-garamond/files/cormorant-garamond-latin-400-italic.woff2?url';
@@ -76,6 +77,9 @@ const splashObjects = [
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+  {inject()}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content={site.themeColor}>
 <meta name="robots" content="noindex, nofollow">

@@ -6,12 +6,16 @@ import { days } from '../data/events';
 import '../styles/buttons.css';
 import '../styles/scroll-layer.css';
 import Icon from '../components/Icon.astro';
+import { inject } from '@vercel/analytics';
 ---
 
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+  {inject()}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="robots" content="noindex, nofollow">
 <title>Scroll test</title>
